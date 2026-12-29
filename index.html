@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenRoute | Home</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Inter:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+  
+<body>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <b class="logo">OpenRoute</b>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="profile.html">My route</a>
+      <a href="find.html">Find jobs</a>
+      <a href="students.html">For students</a>
+      <span id="signin-slot"></span>
+    </nav>
+
+    <main class="wrap-inner">
+      <h1>Find the internship within reach</h1>
+      <p class="lead">Internships and research roles ranked by distance, prestige and fit with your interests.</p>
+      <div id="plan-slot"></div>
+
+      <svg class="route" viewBox="0 0 1000 110" role="img" aria-label="Route: tell us about you, pick your area, get ranked matches, apply">
+        <path d="M30 35H260L310 65H640L690 35H960"/>
+        <circle cx="30" cy="35" r="14"/><text x="30" y="100">About you</text>
+        <circle cx="350" cy="65" r="14"/><text x="350" y="100" text-anchor="middle">Your area</text>
+        <circle cx="650" cy="65" r="14"/><text x="650" y="100" text-anchor="middle">Ranked matches</text>
+        <circle cx="960" cy="35" r="14"/><text x="960" y="100" text-anchor="end">Apply</text>
+      </svg>
+
+      <div class="cards">
+        <section class="card"><h2>Ranked for you</h2><p>Each match is scored on proximity, program prestige and your interests.</p></section>
+        <section class="card"><h2>Live alerts</h2><p>Hear about new openings and closing deadlines as they happen.</p></section>
+        <section class="card"><h2>Details in one place</h2><p>Requirements, pay, contacts and mutual connections.</p></section>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+  <script src="buttons.js"></script>
+</body>
+</html>
