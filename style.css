@@ -1,0 +1,76 @@
+:root {
+  color-scheme: light;
+  --bg: #F5F7FB;
+  --surface: #fff;
+  --ink: #14213D;
+  --muted: #51607A;
+  --line: #D8DFEC;
+  --link: #1F4FD8;
+  --blue: #1F4FD8;
+  --amber: #FFB000;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #0F172A;
+    --surface: #19233B;
+    --ink: #EEF2FB;
+    --muted: #B4BFD6;
+    --line: #31405F;
+    --link: #93B0FF;
+  }
+}
+
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 Inter, sans-serif; }
+a { color: var(--link); text-decoration: none; }
+a:hover { color: var(--ink); }
+
+.wrap { max-width: 1160px; margin: 0 auto; padding: 24px; }
+.wrap, .wrap-inner { display: flex; flex-direction: column; gap: 24px; }
+
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; }
+.logo { margin-right: auto; font: 800 24px "Bricolage Grotesque", sans-serif; }
+
+h1, h2 { margin: 0; font-family: "Bricolage Grotesque", sans-serif; }
+h1 { max-width: 720px; margin-top: 48px; font-size: clamp(40px, 7vw, 64px); line-height: 1.05; }
+h2 { font-size: 20px; }
+p { margin: 0; color: var(--muted); }
+.lead { max-width: 560px; }
+
+.route { width: 100%; height: auto; }
+.route path { fill: none; stroke: var(--blue); stroke-width: 10; stroke-linecap: round; }
+.route circle { fill: var(--surface); stroke: var(--ink); stroke-width: 5; }
+.route text { fill: var(--ink); font-size: 17px; }
+
+.cards { display: flex; flex-wrap: wrap; gap: 20px; }
+.card {
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+/* Applied to the buttons that p5.js creates */
+.btn {
+  min-height: 44px;
+  padding: 0 20px;
+  background: var(--blue);
+  color: #fff;
+  border: 0;
+  border-radius: 8px;
+  font: 600 15px Inter, sans-serif;
+  cursor: pointer;
+  transition: background-color .15s, transform .15s;
+}
+.btn:hover { background: #173DA8; transform: translateY(-2px); }
+.btn:active { transform: translateY(0); }
+.btn:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .btn { transition: none; }
+  .btn:hover { transform: none; }
+}
